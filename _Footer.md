@@ -1,1 +1,1 @@
-Custom Footer
+[Home](https://github.com/gypsy5171/MeetingMaker/wiki)
