@@ -1,1 +1,1 @@
-[Home](https://github.com/gypsy5171/MeetingMaker/wiki)
+[Home](https://github.com/gypsy5171/MeetingMaker/wiki)  [Other BarBot Projects](https://github.com/gypsy5171/MeetingMaker/wiki/Other-Barbot-Projects)
